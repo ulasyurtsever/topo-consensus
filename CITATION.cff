@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "topo-consensus: consensus selection and topological evaluation of sample-based crack and mortar segmentation"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ulasyurtsever/topo-consensus"
+authors:
+  - family-names: Yurtsever
+    given-names: Ulaş
+    affiliation: "Department of Computer Engineering, Faculty of Computer and Information Sciences, Sakarya University, Türkiye"
+abstract: >-
+  Code for the study "Available and recovered topological improvement in
+  sample-based crack and mortar segmentation". It trains a conditional
+  diffusion model and a deterministic ensemble, derives candidate masks from
+  their predictions, applies consensus selection with several losses, and
+  measures the available improvement, the realized gain and the selection loss
+  with the Betti matching error.

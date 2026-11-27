@@ -1,0 +1,233 @@
+{
+  "fixed_candidates": {
+    "crack500/diffusion": [
+      0.3,
+      0.6,
+      1,
+      "c_m"
+    ],
+    "crack500/diffusion_k5": [
+      0.3,
+      0.6,
+      1,
+      "c_m"
+    ],
+    "crack500/ensemble": [
+      0.3,
+      0.6,
+      1,
+      "c_m"
+    ],
+    "deepcrack/diffusion": [
+      0.5,
+      0.5,
+      0,
+      "c_m"
+    ],
+    "deepcrack/diffusion_k5": [
+      0.5,
+      0.5,
+      0,
+      "c_m"
+    ],
+    "deepcrack/ensemble": [
+      0.3,
+      0.6,
+      1,
+      "c_m"
+    ],
+    "topomortar/diffusion": [
+      0.2,
+      0.5,
+      1,
+      "c_m"
+    ],
+    "topomortar/diffusion_k5": [
+      0.3,
+      0.3,
+      0,
+      "c_m"
+    ]
+  },
+  "models": {
+    "crack500_diffusion_seed1": {
+      "aggregate_operation": "remove30_close1",
+      "dataset": "crack500",
+      "energy_weights": {
+        "32": [
+          0.3704769040772074,
+          -0.010022085211719094
+        ],
+        "5": [
+          0.4335487939177353,
+          -0.036488268751068434
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 1
+    },
+    "crack500_diffusion_seed2": {
+      "aggregate_operation": "remove30_close1",
+      "dataset": "crack500",
+      "energy_weights": {
+        "32": [
+          0.6169535229057282,
+          0.21154708243561784
+        ],
+        "5": [
+          0.8914395410455975,
+          0.29472480615779434
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 2
+    },
+    "crack500_diffusion_seed3": {
+      "aggregate_operation": "remove30_close1",
+      "dataset": "crack500",
+      "energy_weights": {
+        "32": [
+          0.31464720256747647,
+          0.4136417994931142
+        ],
+        "5": [
+          0.333962003774467,
+          0.5145958171071875
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 3
+    },
+    "crack500_ensemble": {
+      "aggregate_operation": "remove100",
+      "dataset": "crack500",
+      "energy_weights": {
+        "5": [
+          -1042543.9681262814,
+          -10068472.012710797
+        ]
+      },
+      "generator": "ensemble",
+      "sample_operation": "remove30_close1",
+      "seed": 0
+    },
+    "deepcrack_diffusion_seed1": {
+      "aggregate_operation": "remove30_close1",
+      "dataset": "deepcrack",
+      "energy_weights": {
+        "32": [
+          7008.591408505372,
+          0.24102244805869805
+        ],
+        "5": [
+          19244.228729903436,
+          0.6280957163243786
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 1
+    },
+    "deepcrack_diffusion_seed2": {
+      "aggregate_operation": "remove100",
+      "dataset": "deepcrack",
+      "energy_weights": {
+        "32": [
+          3.932546006317574,
+          0.47746947422972624
+        ],
+        "5": [
+          24709.54192362088,
+          2.586619543283253
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 2
+    },
+    "deepcrack_diffusion_seed3": {
+      "aggregate_operation": "remove100",
+      "dataset": "deepcrack",
+      "energy_weights": {
+        "32": [
+          1223.1823960106271,
+          -0.07022234349407498
+        ],
+        "5": [
+          17684.515475406122,
+          0.19610135399683815
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 3
+    },
+    "deepcrack_ensemble": {
+      "aggregate_operation": "remove100",
+      "dataset": "deepcrack",
+      "energy_weights": {
+        "5": [
+          26328.713580461954,
+          -261665.7991334288
+        ]
+      },
+      "generator": "ensemble",
+      "sample_operation": "remove100",
+      "seed": 0
+    },
+    "topomortar_diffusion_seed1": {
+      "aggregate_operation": "remove30_close1",
+      "dataset": "topomortar",
+      "energy_weights": {
+        "32": [
+          28648.54853409685,
+          -17.413246051526514
+        ],
+        "5": [
+          160272.07995138105,
+          -30.114671617463404
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 1
+    },
+    "topomortar_diffusion_seed2": {
+      "aggregate_operation": "remove30_close1",
+      "dataset": "topomortar",
+      "energy_weights": {
+        "32": [
+          43178.54666115014,
+          -32.55865682147156
+        ],
+        "5": [
+          82789.82850446855,
+          -39.5699311004905
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 2
+    },
+    "topomortar_diffusion_seed3": {
+      "aggregate_operation": "remove30_close1",
+      "dataset": "topomortar",
+      "energy_weights": {
+        "32": [
+          78681.43010447925,
+          -4.851432160190821
+        ],
+        "5": [
+          183374.52077518543,
+          -18.679118730953252
+        ]
+      },
+      "generator": "diffusion",
+      "sample_operation": "remove30_close1",
+      "seed": 3
+    }
+  }
+}
