@@ -1,0 +1,21 @@
+# Environment used for the results of the article. PyTorch is installed from the
+# CUDA 13.0 wheel index and Betti-Matching-3D is built from source (see README).
+name: topo-consensus
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - numpy=2.5.5
+  - scipy=1.18.1
+  - pandas=3.1.1
+  - scikit-image=0.26.0
+  - pyyaml=6.0.3
+  - pillow=13.0.0
+  - gudhi=3.13.0
+  - cmake
+  - pybind11
+  - pytest
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu130
+      - torch==2.14.1
